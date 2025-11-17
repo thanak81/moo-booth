@@ -1081,7 +1081,7 @@ export default function PhotoBooth() {
       {/* Footer */}
       <footer className="mt-12 text-sm text-[#6B4F3B] opacity-80">
         <p>© {new Date().getFullYear()} Moo Coffee x Moo Booth ☕📸</p>
-        <p>Made with love & caffeine 💖</p>
+        {/* <p>MTN20</p> */}
       </footer>
     </div>
   );
